@@ -1,0 +1,7 @@
+.main-nav ul { list-style:none; 
+  padding:0; display:flex; gap:16px; }
+.main-nav a { text-decoration:none; padding:8px 12px; color:#333; border-radius:4px; }
+.main-nav li > a:first-child { font-weight:700; } /* first child link bold (if first child) */
+.main-nav a:hover { background:#f1f1f1; color:#111; } /* hover */
+.main-nav a.active { background:#e67e22; color:#fff; } /* active link */
+.main-nav a[data-role="special"] { border:1px dashed #ccc; } /* attribute selector */

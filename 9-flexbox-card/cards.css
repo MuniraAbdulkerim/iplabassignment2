@@ -1,0 +1,2 @@
+.cards { display:flex; flex-wrap:wrap; gap:16px; padding:20px; }
+.card { flex:1 1 220px; background:#fff; border:1px solid #ddd; padding:16px; border-radius:6px; min-width:200px; text-align:center; }

@@ -1,0 +1,8 @@
+.grid { display:grid; grid-template-columns: 240px 1fr; grid-template-rows: 60px 1fr 40px; grid-template-areas:
+  "header header"
+  "sidebar main"
+  "footer footer"; height:100vh; gap:12px; padding:12px; }
+.header { grid-area: header; background:#2c3e50; color:#fff; padding:12px; }
+.sidebar { grid-area: sidebar; background:#f5f5f5; padding:12px; }
+.main { grid-area: main; background:#fff; padding:12px; overflow:auto; }
+.footer { grid-area: footer; background:#eee; padding:12px; text-align:center; }

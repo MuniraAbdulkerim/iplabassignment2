@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Cards with Transitions & Animations</title>
+    <link rel="stylesheet" href="product.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>E-commerce <span class="highlight">Product Cards</span></h1>
+            <p class="subtitle">Interactive cards with CSS transitions & animations</p>
+        </header>
+
+        <div class="controls">
+            <div class="control-group">
+                <label for="animationSpeed">Animation Speed:</label>
+                <select id="animationSpeed">
+                    <option value="slow">Slow (1.5s)</option>
+                    <option value="normal" selected>Normal (0.8s)</option>
+                    <option value="fast">Fast (0.3s)</option>
+                </select>
+            </div>
+            <div class="control-group">
+                <label for="hoverEffect">Hover Effect:</label>
+                <select id="hoverEffect">
+                    <option value="scale">Scale Up</option>
+                    <option value="lift">Lift & Shadow</option>
+                    <option value="rotate">3D Rotate</option>
+                </select>
+            </div>
+            <button id="resetAnimations" class="btn-reset">
+                <i class="fas fa-redo"></i> Reset Animations
+            </button>
+        </div>
+
+        <div class="products-grid">
+            <!-- Product Card 1 with loading animation -->
+            <div class="product-card" data-id="1">
+                <div class="product-image">
+                    <div class="loading-animation">
+                        <div class="spinner"></div>
+                        <p>Loading image...</p>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=300&fit=crop" 
+                         alt="Wireless Headphones" class="product-img">
+                    <div class="image-overlay">
+                        <span class="badge">Best Seller</span>
+                        <button class="quick-view"><i class="fas fa-eye"></i> Quick View</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Premium Wireless Headphones</h3>
+                    <p class="product-description">Noise-cancelling over-ear headphones with 30-hour battery life.</p>
+                    <div class="product-meta">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span class="rating-count">(128)</span>
+                        </div>
+                        <div class="price">
+                            <span class="current-price">$149.99</span>
+                            <span class="original-price">$199.99</span>
+                        </div>
+                    </div>
+                    <div class="product-actions">
+                        <button class="btn-add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <button class="btn-wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 2 -->
+            <div class="product-card" data-id="2">
+                <div class="product-image">
+                    <div class="loading-animation">
+                        <div class="spinner"></div>
+                        <p>Loading image...</p>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=400&h=300&fit=crop" 
+                         alt="Smart Watch" class="product-img">
+                    <div class="image-overlay">
+                        <span class="badge new">New</span>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Smart Watch Pro</h3>
+                    <p class="product-description">Health monitoring, GPS, and waterproof design for active lifestyles.</p>
+                    <div class="product-meta">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span class="rating-count">(94)</span>
+                        </div>
+                        <div class="price">
+                            <span class="current-price">$299.99</span>
+                        </div>
+                    </div>
+                    <div class="product-actions">
+                        <button class="btn-add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <button class="btn-wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 3 -->
+            <div class="product-card" data-id="3">
+                <div class="product-image">
+                    <div class="loading-animation">
+                        <div class="spinner"></div>
+                        <p>Loading image...</p>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w-400&h=300&fit=crop" 
+                         alt="Bluetooth Speaker" class="product-img">
+                    <div class="image-overlay">
+                        <span class="badge sale">Sale -25%</span>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Portable Bluetooth Speaker</h3>
+                    <p class="product-description">360° sound, 24-hour battery, IPX7 waterproof rating.</p>
+                    <div class="product-meta">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-count">(256)</span>
+                        </div>
+                        <div class="price">
+                            <span class="current-price">$79.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                    </div>
+                    <div class="product-actions">
+                        <button class="btn-add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <button class="btn-wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 4 -->
+            <div class="product-card" data-id="4">
+                <div class="product-image">
+                    <div class="loading-animation">
+                        <div class="spinner"></div>
+                        <p>Loading image...</p>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w-400&h=300&fit=crop" 
+                         alt="Smartphone" class="product-img">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Flagship Smartphone</h3>
+                    <p class="product-description">Triple camera system, 5G connectivity, and all-day battery.</p>
+                    <div class="product-meta">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span class="rating-count">(312)</span>
+                        </div>
+                        <div class="price">
+                            <span class="current-price">$899.99</span>
+                        </div>
+                    </div>
+                    <div class="product-actions">
+                        <button class="btn-add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <button class="btn-wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 5 -->
+            <div class="product-card" data-id="5">
+                <div class="product-image">
+                    <div class="loading-animation">
+                        <div class="spinner"></div>
+                        <p>Loading image...</p>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?w-400&h=300&fit=crop" 
+                         alt="Laptop" class="product-img">
+                    <div class="image-overlay">
+                        <span class="badge">Limited Stock</span>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Ultra-Thin Laptop</h3>
+                    <p class="product-description">14-inch 4K display, 16GB RAM, 1TB SSD, lightweight design.</p>
+                    <div class="product-meta">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span class="rating-count">(178)</span>
+                        </div>
+                        <div class="price">
+                            <span class="current-price">$1,299.99</span>
+                        </div>
+                    </div>
+                    <div class="product-actions">
+                        <button class="btn-add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <button class="btn-wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 6 -->
+            <div class="product-card" data-id="6">
+                <div class="product-image">
+                    <div class="loading-animation">
+                        <div class="spinner"></div>
+                        <p>Loading image...</p>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w-400&h=300&fit=crop" 
+                         alt="Running Shoes" class="product-img">
+                    <div class="image-overlay">
+                        <span class="badge new">Just Released</span>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Professional Running Shoes</h3>
+                    <p class="product-description">Lightweight, breathable, with advanced cushioning technology.</p>
+                    <div class="product-meta">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-count">(423)</span>
+                        </div>
+                        <div class="price">
+                            <span class="current-price">$129.99</span>
+                            <span class="original-price">$159.99</span>
+                        </div>
+                    </div>
+                    <div class="product-actions">
+                        <button class="btn-add-to-cart">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <button class="btn-wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="animation-demo">
+            <h2>CSS Animation & Transition Demo</h2>
+            <div class="demo-container">
+                <div class="demo-card" id="demoScale">
+                    <h3>transform: scale()</h3>
+                    <p>Hover to scale up</p>
+                </div>
+                <div class="demo-card" id="demoRotate">
+                    <h3>transform: rotate()</h3>
+                    <p>Hover to rotate</p>
+                </div>
+                <div class="demo-card" id="demoTranslate">
+                    <h3>transform: translate()</h3>
+                    <p>Hover to move</p>
+                </div>
+                <div class="demo-card" id="demoKeyframes">
+                    <h3>@keyframes</h3>
+                    <p>Continuous animation</p>
+                </div>
+            </div>
+        </div>
+
+        <footer class="instructions">
+            <h3>Instructions:</h3>
+            <ul>
+                <li>🎯 <strong>Hover</strong> over product cards to see the "lift" effect</li>
+                <li>🔄 Each card has a <strong>loading animation</strong> that runs when the page loads</li>
+                <li>⚙️ Use the controls above to adjust <strong>animation speed</strong> and <strong>hover effects</strong></li>
+                <li>✨ Buttons and badges have <strong>micro-transitions</strong> for smooth interactions</li>
+                <li>🔄 Click "Reset Animations" to replay loading animations</li>
+            </ul>
+        </footer>
+    </div>
+
+    <script src="product.js"></script>
+</body>
+</html>

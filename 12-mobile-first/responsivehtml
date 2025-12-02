@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Mobile-First Layout</title>
+  <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+  <div class="grid">
+    <div class="item">Item A</div>
+    <div class="item">Item B</div>
+    <div class="item">Item C</div>
+    <div class="item">Item D</div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,10 @@
+body { margin:0; font-family:Arial, sans-serif; }
+.topbar {
+  position: fixed; top:0; left:0; right:0;
+  background:#2c3e50; color:#fff; padding:12px; z-index:1000;
+}
+.content { padding-top:60px; } /* to avoid topbar overlap */
+.back-to-top {
+  position: fixed; right:18px; bottom:18px;
+  padding:10px 12px; background:#e67e22; color:#fff; border:none; border-radius:4px;
+}

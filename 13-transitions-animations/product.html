@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Product Card</title>
+  <link rel="stylesheet" href="product.css">
+</head>
+<body>
+  <div class="product-card">
+    <div class="img-wrap">
+      <div class="spinner"></div>
+      <img src="https://via.placeholder.com/300x200" alt="product">
+    </div>
+    <h3>Product Name</h3>
+    <p>$29.99</p>
+  </div>
+
+  <script>
+    const img = document.querySelector(".img-wrap img");
+    const spinner = document.querySelector(".spinner");
+
+    img.onload = function() {
+      spinner.style.display = "none";
+      img.style.opacity = "1";
+    };
+  </script>
+</body>
+</html>

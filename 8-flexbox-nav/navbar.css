@@ -1,0 +1,10 @@
+.navbar { display:flex; justify-content:space-between; align-items:center; padding:12px 20px; background:#fff; border-bottom:1px solid #eee; }
+.logo { font-weight:700; }
+.menu { display:flex; gap:16px; list-style:none; margin:0; padding:0; }
+.menu a { text-decoration:none; color:#333; }
+
+/* Responsive: stack on small screens */
+@media (max-width:600px) {
+  .navbar { flex-direction:column; align-items:flex-start; gap:10px; }
+  .menu { flex-direction:column; width:100%; }
+}

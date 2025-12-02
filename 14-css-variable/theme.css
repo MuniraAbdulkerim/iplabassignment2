@@ -1,0 +1,13 @@
+:root {
+  --bg: #ffffff;
+  --text: #222222;
+  --primary: #3498db;
+  --transition: 0.3s;
+}
+.dark-theme {
+  --bg: #121212;
+  --text: #f0f0f0;
+  --primary: #2980b9;
+}
+body { background:var(--bg); color:var(--text); transition: background var(--transition), color var(--transition); font-family:Arial, sans-serif; padding:32px; }
+button { background:var(--primary); color:#fff; border:none; padding:8px 12px; border-radius:4px; cursor:pointer; }
